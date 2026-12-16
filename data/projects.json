@@ -4,20 +4,20 @@
     {
       "title": "JamFlow",
       "category": "systems",
-      "description": "A participatory singing and event-production tool that turns an approved song set into projector-ready decks and matching songbooks, with validated arrangement flows, browser-side PowerPoint generation, portable project backups and a mobile-friendly event experience.",
+      "description": "A browser-based event and participatory-singing tool used for Manamantha 2.0. Turns user-provided song packs into editable presentation decks and printable songbooks, with setlist and section controls, themes, previews and project backup/restore.",
       "tags": [
-        "Product Engineering",
-        "Events",
-        "PWA",
+        "Event-tested",
+        "JavaScript",
         "PptxGenJS",
-        "Human-in-the-loop"
+        "Product engineering",
+        "Presentation tools"
       ],
       "live": "https://jamflow-studio.vercel.app/"
     },
     {
       "title": "CodeGen UI",
       "category": "systems",
-      "description": "An interactive AI code-generation product for exploring structured planning, self-consistency, critique, refinement and progressive enhancement through an editable Python code arena.",
+      "description": "A React and Flask prototype for experimenting with LLM code-generation workflows, including structured planning, candidate generation, editable code and critique/refinement. An experimental tool, not a deployed enterprise system.",
       "tags": [
         "LLM Systems",
         "Code Generation",
@@ -31,7 +31,7 @@
     {
       "title": "Drug–Adverse Event Reasoner",
       "category": "research",
-      "description": "A multi-source biomedical reasoning system combining RxNorm normalization, CADEC, the Ontology of Adverse Events, SapBERT, FAISS and interpretable graph-path evidence.",
+      "description": "A biomedical research pipeline integrating CADEC, RxNorm and the Ontology of Adverse Events with SapBERT, FAISS and interpretable evidence paths. Research only; not a clinical deployment.",
       "tags": [
         "Knowledge Graphs",
         "Biomedical NLP",
@@ -43,7 +43,7 @@
     {
       "title": "Code Generation Research",
       "category": "research",
-      "description": "HumanEval experimentation across structured reasoning, self-consistency, planning, self-refinement, recursive criticism and test-based enhancement — the research track behind my broader code-generation work.",
+      "description": "Master’s thesis experiments comparing structured prompting, self-planning, self-consistency and iterative refinement on benchmarks including HumanEval, with controlled baseline and pass@1 evaluation.",
       "tags": [
         "LLM Evaluation",
         "HumanEval",
@@ -55,7 +55,7 @@
     {
       "title": "Gradient Ascent Syndicate",
       "category": "community",
-      "description": "An open-source effort to build a comprehensive, implementation-first AI/ML curriculum spanning mathematical foundations, classical ML, deep learning, LLMs and agents.",
+      "description": "A contributor-led open AI/ML curriculum covering mathematical foundations, classical and deep learning, retrieval, LLMs and evaluation, with shared learning units and contribution workflows.",
       "tags": [
         "Open Source",
         "Education",
